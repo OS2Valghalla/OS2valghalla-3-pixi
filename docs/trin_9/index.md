@@ -9,7 +9,9 @@ nav_order: 11
 Du kan klikke på **Actions** for at følge med i, hvor langt commit'et er kommet.
 
 🟤 En brun prik betyder, at bygningen (*build*) stadig er i gang.
+
 🟢 En grøn prik betyder, at bygningen er gennemført uden fejl.
+
 🔴 En rød prik betyder, at der er opstået en fejl.
 
 ![Følg med i bygningen](../images/09_actions_for_at_se_bygget.png)
