@@ -20,7 +20,7 @@ Hvis du ikke har en bruger på GitHub, skal du oprette en først: [https://githu
 
 ![Billede af github forside](docs/images/00_opret_profil.png)
 
-
+<br><br>
 ### Vejledning som pdf
 
 📄 [Hent PIXI-vejledning (PDF)](documents/Pixivejledning_just-the-docs.pdf)
