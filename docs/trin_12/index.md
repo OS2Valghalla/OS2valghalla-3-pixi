@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 12"
+nav_order: 14
 ---
 
 ## Trin 12: Opret filer og mapper

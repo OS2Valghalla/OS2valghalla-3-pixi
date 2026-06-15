@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 11"
+nav_order: 13
 ---
 
 ## Trin 11: Ret `index.md` til og angiv titel
