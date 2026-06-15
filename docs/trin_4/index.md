@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 4"
+nav_order: 6
 ---
 
 ## Trin 4: Vælg ejer til repository'et

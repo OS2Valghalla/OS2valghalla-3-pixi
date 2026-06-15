@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 2"
+nav_order: 4
 ---
 
 # Vælg den rigtige skabelon

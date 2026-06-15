@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 3"
+nav_order: 5
 ---
 
 # Opret repository

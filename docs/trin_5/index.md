@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 5"
+nav_order: 7
 ---
 
 ## Trin 5: Byg repository'et

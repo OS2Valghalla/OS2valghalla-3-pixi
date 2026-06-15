@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 1"
+nav_order: 3
 ---
 
 # OS2 hovedorganisation på GitHub

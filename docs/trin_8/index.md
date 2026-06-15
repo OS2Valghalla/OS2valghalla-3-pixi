@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 8"
+nav_order: 10
 ---
 
 ## Trin 8: Færdiggør bygning af siden

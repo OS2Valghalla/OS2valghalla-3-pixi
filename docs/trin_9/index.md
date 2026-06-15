@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 9"
+nav_order: 11
 ---
 
 ## Trin 9: Følg med i dit commit

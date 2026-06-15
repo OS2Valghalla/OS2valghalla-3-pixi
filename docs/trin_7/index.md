@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 7"
+nav_order: 9
 ---
 ## Trin 7: Klargør Pages
 

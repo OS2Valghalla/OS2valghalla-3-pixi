@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Trin 6"
+nav_order: 8
 ---
 
 ## Trin 6: Open Source licens
