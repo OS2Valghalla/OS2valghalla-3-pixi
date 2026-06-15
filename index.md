@@ -23,7 +23,7 @@ Hvis du ikke har en bruger på GitHub, skal du oprette en først: [https://githu
 <br><br>
 ### Vejledning som pdf
 
-<a href="documents/Pixivejledning_just-the-docs.pdf" download>📄 Hent PIXI-vejledning</a>
+[Download vejledning](docs/documents/Pixivejledning_just-the-docs.pdf)
 
 <!--
 Første ændring i index.md filen (:
