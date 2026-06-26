@@ -25,6 +25,31 @@ Hvis du ikke har en bruger på GitHub, skal du oprette en først: [https://githu
 
 [Download vejledning](docs/documents/Pixivejledning_just-the-docs.pdf)
 
+<br><br>
+### Hvordan kan du bruge siden
+
+Under menupunktet Trin | samlet er det meste af koden sat op med html for at lave trinene, så de kan foldes ud. Billeder og link er også lagt ind med html. Den grå/lilla boks i toppen af forsiden er lagt ind med html og en smule css.
+
+Menupunkterne Trin 1 - 12 er sat op med markdown og billeder og link er lagt ind med markdown.
+
+**Filtype**: Alle filer er markdownfiler og gemmes som .md<br>
+Adskild filnavne der består af flere ord med underscore, FX my_first_page.md
+
+Linjeskift kan i markdown laves med to linjeskift og i både markdown og html med \<br>
+
+**Menupunkterne**: fremstår som et mappetræ i github, [det kan ses her](https://github.com/OS2Valghalla/OS2valghalla-3-pixi/tree/main/docs) - alle mapperne i denne PIXI indeholder kun én fil: index, hvilket er den første fil, der altid kigges efter, når siden renderes. Man kan sagtens have flere filer.
+
+**Header**: Der skal altid skrives en header i filen, ellers vises den ikke - se hvordan man gør i filerne.
+
+Man kan se, hvordan siden og ændringer ser ud under fanen/tab: Preview og foretage ændringer ved at vælge fanen/tab: Edit og/eller blyant.
+
+Der er i denne PIXI oprettet to mapper, en til dokumenter (til download) og en til billeder. Alle de andre sider henviser til dokumenter/billeder i disse mapper, på den måde, skal det kun vedligeholdes et sted.
+
+Mappe og filnavne skal altid være med **små bogstaver** og adskilles med **underscore**.
+
+Så er der bare tilbage at sige: God fornøjelse - og husk, hvis det driller, kan man altid starte forfra eller spørge en ven :smile:
+
+
 <!--
 Første ændring i index.md filen (:
 
