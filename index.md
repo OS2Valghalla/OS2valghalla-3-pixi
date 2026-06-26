@@ -28,7 +28,7 @@ Hvis du ikke har en bruger på GitHub, skal du oprette en først: [https://githu
 <br><br>
 ### Hvordan kan du bruge siden
 
-Under menupunktet Trin | samlet er det meste af koden sat op med html for at lave trinene, så de kan foldes ud. Billeder og link er også lagt ind med html. Den grå/lilla boks i toppen af forsiden er lagt ind med html og en smule css.
+Under menupunktet Trin \| samlet er det meste af koden sat op med html for at lave trinene, så de kan foldes ud. Billeder og link er også lagt ind med html. Den grå/lilla boks i toppen af forsiden er lagt ind med html og en smule css.
 
 Menupunkterne Trin 1 - 12 er sat op med markdown og billeder og link er lagt ind med markdown.
 
